@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Yashvardhan Vashishtha</title><desc id="desc">Cybersecurity researcher and software engineer. Security, applied AI, open source.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101922"/><stop offset="1" stop-color="#090e17"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b5c9e5" stroke-opacity=".055"/></pattern>
+ <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4b83ed"/><stop offset=".54" stop-color="#75e5d1"/><stop offset="1" stop-color="#75e5d1" stop-opacity=".2"/></linearGradient>
+</defs>
+<rect width="1200" height="330" rx="20" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="1197" height="327" rx="18.5" fill="url(#grid)" stroke="#26394b" stroke-width="1.5"/>
+<rect x="53" y="45" width="8" height="8" rx="2" fill="#72e3cb"/>
+<text x="76" y="53" fill="#aabbd0" font-family="monospace" font-size="15" letter-spacing="2">SECURITY / ENGINEERING / RESEARCH</text>
+<text x="49" y="123" fill="#f2f5fa" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1.7">Yashvardhan</text>
+<text x="49" y="184" fill="#f2f5fa" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1.7">Vashishtha<tspan fill="#72e3cb">.</tspan></text>
+<text x="53" y="230" fill="#aabbd0" font-family="Arial, Helvetica, sans-serif" font-size="22">Building for security. Thinking in systems.</text>
+<path d="M53 264H1147" stroke="#354658" stroke-opacity=".8"/>
+<text x="53" y="295" fill="#72e3cb" font-family="monospace" font-size="15" letter-spacing="1">NFSU  ·  RESEARCH  ·  OPEN SOURCE</text>
+<g transform="translate(725 72)" fill="none" stroke-width="1.3" stroke="#31465b">
+ <path d="M0 0H408V162H0Z" stroke-dasharray="3 6"/><path d="M0 81H408M102 0V162M204 0V162M306 0V162" opacity=".65"/>
+ <path d="M0 128C20 128 27 125 42 122S68 143 83 117S102 47 121 91S145 154 163 103S183 22 203 81S223 149 244 95S271 43 291 96S318 132 336 93S358 67 375 85S397 83 408 81" stroke="url(#signal)" stroke-width="3" stroke-linecap="round"/>
+ <path d="M0 148L408 148" stroke-dasharray="2 6"/>
+ <circle cx="203" cy="81" r="5" fill="#75e5d1" stroke="#0d1721" stroke-width="2"/>
+</g>
+<text x="1135" y="52" text-anchor="end" fill="#71859a" font-family="monospace" font-size="13" letter-spacing="1.5">INDIA / IST</text>
+</svg>
